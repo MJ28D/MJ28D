@@ -1,4 +1,4 @@
-### Hi, I'm Jeed 
+### Hi, I'm MJ
 
 DS & AI student · Building practical AI tools and data-driven workflows
 
