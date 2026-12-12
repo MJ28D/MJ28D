@@ -24,9 +24,6 @@ DS & AI student · Building practical AI tools and data-driven workflows
 - **[twitch-arabizi-translator](https://github.com/MJ28D/twitch-arabizi-translator)**  
   Real-time Twitch chatbot that detects and translates Gulf/Saudi Arabizi into natural Arabic using regex pre-filtering, chat context memory, and Gemini API.
 
-- **[M42-Orion-Nebula-Analysis](https://github.com/MJ28D/M42-Orion-Nebula-Analysis)**  
-  Astronomical data analysis pipeline processing raw nebula observations into calibrated insights using Python.
-
 - **[FITS-files-analysis-python](https://github.com/MJ28D/FITS-files-analysis-python)**  
   A collection of Jupyter notebooks for analyzing astronomical FITS images (nebula, moon, and solar observations).
 
